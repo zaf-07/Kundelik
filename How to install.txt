@@ -1,0 +1,5 @@
+1 --> Win+R
+2 --> cmd
+3 --> pip install playwright
+4 --> playwright install
+

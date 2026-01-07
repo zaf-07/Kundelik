@@ -1,0 +1,26 @@
+q = 'Qwerty2022'
+login_password = {
+    # 'zafarazatov': q,
+    # 'anelya1': q,
+    # 'farrukhbadambaev': q,
+    # 'akmalilkhamzhonov':q,
+    # 'tursumat_06': q,
+    # 'bellaismailzade': q,
+    # 'charoskochkorova': q,
+    # 'makhamatkulovbekhruz': q,
+    # 'daniiarmirzakhmatov': q,
+    # 'dilnozamuratkhanova': q,
+    # 'mukhamedova.madina20': q,
+    # 'znigmatillaev': q,
+    # 'shokhrukhnishanbaev': q,
+
+    # 'zeboniiazkulova':  q,
+    # 'madinanuriddinova': q,
+    # 'rakhymzhanovarman': q,
+    # 'asylrakhymzhanov': q,
+    # 'nodirbekravshanbekov': q,
+    # 'samandarturabbaev': q,
+    # 'akilatursinshikova': q,
+    # 'parvizubaidullaev': q,
+    # 'shevtsovaviktoriia20': q,
+}
