@@ -1,4 +1,5 @@
 q = 'password'
 login_password = {
-    'login': q,
+    'example_user1': 'example_password',
+
 }
